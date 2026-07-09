@@ -7,6 +7,7 @@ export default defineNuxtConfig({
     cssPath: ['~/assets/css/main.css', { injectPosition: 'first' }],
   },
   app: {
+    baseURL: process.env.NUXT_APP_BASE_URL || '/ekstra/',
     head: {
       title: 'eKstra Dashboard',
       link: [
